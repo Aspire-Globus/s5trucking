@@ -1015,7 +1015,7 @@
             </div>
           </div>
         </div>
-        <p class="footer-copyright">©2025 All Rights Reserved | <a href="#">Privacy Policy</a></p>
+        <p class="footer-copyright">©<span id="copyright-year"></span> All Rights Reserved | <a href="#">Privacy Policy</a></p>
       </div>
     </footer>
 
@@ -1023,6 +1023,10 @@
       <a href="tel:+13477412373">Call Now • (347) 741-2373</a>
     </div>
 
+    <script>
+      document.getElementById("copyright-year").textContent =
+        new Date().getFullYear();
+    </script>
     <script>
       // Mobile menu toggle
       const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
